@@ -1,4 +1,4 @@
-﻿### Hive Mind (Uniform theme)
+### Hive Mind (Uniform theme)
 ### Created by Miranda van den Brink
 
 RESHIVE1 = {
